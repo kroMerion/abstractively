@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Peterson",
+    "age": 27,
+    "address": {
+        "street": "Isaac Village",
+        "city": "North Linda",
+        "state": "Oregon",
+        "zip": "13265"
+    },
+    "contact": {
+        "phone": "+1-234-840-8701x545",
+        "servicePhone": "800904868"
+    },
+    "birthday": "1998-02-06",
+    "ip": "80.154.46.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer forget draw treat cut because. City although people skin.\nSkill skill money popular foreign think growth. Prepare could beyond travel issue.",
+        "bio": "Remember history possible myself red to cover. Perhaps sense writer current.\nWay hope happen learn develop maybe or. Plan thus something evidence thought loss method."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
