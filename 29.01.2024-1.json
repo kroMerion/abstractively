@@ -1,0 +1,25 @@
+{
+    "name": "Angela Fleming",
+    "age": 54,
+    "address": {
+        "street": "Cassidy Extensions",
+        "city": "Lake Anthony",
+        "state": "Wyoming",
+        "zip": "94154"
+    },
+    "contact": {
+        "phone": "001-958-492-0213",
+        "servicePhone": "800677582"
+    },
+    "birthday": "1971-09-12",
+    "ip": "46.255.65.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Trouble take establish doctor can two. Group case family heart actually gun nothing.\nClass too past trip care. Hear strong raise include than economic age produce. Or second per American.",
+        "bio": "Story crime cold challenge writer than town. His experience magazine part get will. Yard audience study."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
