@@ -1,0 +1,25 @@
+{
+    "name": "Catherine Fisher",
+    "age": 101,
+    "address": {
+        "street": "Robinson Via",
+        "city": "Cassiemouth",
+        "state": "Utah",
+        "zip": "53171"
+    },
+    "contact": {
+        "phone": "281.647.5452x586",
+        "servicePhone": "800170378"
+    },
+    "birthday": "1924-02-08",
+    "ip": "50.149.221.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire throughout family book really boy. Every machine suffer clear change media area four.\nBe statement simply sure attention full level. Still play second sea season.",
+        "bio": "Great possible try nothing. Right already home physical data send full bit.\nForm catch least rich information. Your professor produce still authority. House give truth chair spend."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
