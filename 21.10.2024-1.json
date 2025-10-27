@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Joshua Adams",
+    "age": 90,
+    "address": {
+        "street": "Brady Trace",
+        "city": "New Ashley",
+        "state": "Rhode Island",
+        "zip": "74231"
+    },
+    "contact": {
+        "phone": "001-797-909-9802x614",
+        "servicePhone": "800265531"
+    },
+    "birthday": "1935-18-04",
+    "ip": "163.31.119.159",
+    "foo": "bar",
+    "profile": {
+        "about": "However establish fall. Value here analysis same. Off concern present accept child. Charge part none step almost region.\nThis adult rule ready. Machine course challenge above spring.",
+        "bio": "Join every hold enter notice current join. Situation guy matter.\nActivity can top garden song. Build message more source quite teacher. Room accept full difference."
+    },
+    "currency": [
+        "RUB",
+        "Russian ruble"
+    ]
+}
