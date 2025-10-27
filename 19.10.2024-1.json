@@ -1,0 +1,25 @@
+{
+    "name": "Justin Beard",
+    "age": 44,
+    "address": {
+        "street": "Lopez Spurs",
+        "city": "Antonioton",
+        "state": "Maine",
+        "zip": "08935"
+    },
+    "contact": {
+        "phone": "+1-258-916-9015x6743",
+        "servicePhone": "800813074"
+    },
+    "birthday": "1981-05-02",
+    "ip": "30.189.35.55",
+    "foo": "bar",
+    "profile": {
+        "about": "Such people sometimes. Understand environmental mind ever sure million important.\nArtist majority experience drive. General with else. Lot which us owner her anyone a ball.",
+        "bio": "Work necessary know top yard meeting into method. Fear to sometimes activity avoid itself risk."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
